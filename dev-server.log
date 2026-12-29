@@ -1,0 +1,25 @@
+
+> autoscope-lk@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3000
+   - Network:      http://23.19.52.1:3000
+
+ ✓ Starting...
+
+   We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+   The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+   	- include was updated to add '.next-dev/types/**/*.ts'
+
+ ✓ Ready in 2.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 10.5s (611 modules)
+ GET / 200 in 11709ms
+ GET / 200 in 379ms
+ GET / 200 in 623ms
+ GET / 200 in 172ms
+ GET / 200 in 667ms
+ GET / 200 in 887ms
+ GET / 200 in 482ms
